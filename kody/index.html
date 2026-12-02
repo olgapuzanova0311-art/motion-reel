@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Нейрокоды для ChatGPT и Claude</title>
+<meta name="description" content="38 коротких кодов для ChatGPT и Claude с полными фразами: копируй и пользуйся">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Unbounded:wght@700;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>/* Лента карточек с кодами, тёмная тема Ольги, оранжевые блоки с интенсивом */
+:root{--bg:#0E0E0E;--card:#171716;--line:#2A2926;--ink:#F4F1EA;--mut:#9A968E;--or:#E8744F;--bl:#6E9BFF;--code:#0A0A0A;
+--disp:"Unbounded","Montserrat",system-ui,sans-serif;--body:"Montserrat",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;
+padding:32px max(16px,env(safe-area-inset-right,0px)) 120px max(16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:26px}
+.badge{display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:99px;padding:6px 16px;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);width:max-content;max-width:100%}
+.badge i{width:9px;height:9px;border-radius:50%;background:var(--or)}
+h1{font-family:var(--disp);font-weight:800;font-size:clamp(32px,7vw,54px);line-height:1.06;margin:0;text-wrap:balance}
+h1 em{font-style:normal;color:var(--or)}
+h2{font-family:var(--disp);font-weight:700;font-size:clamp(21px,4.4vw,28px);line-height:1.18;margin:0;text-wrap:balance}
+p{margin:0;max-width:65ch}.lead{font-size:19px}.mut{color:var(--mut)}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.num{font-family:var(--disp);font-weight:800;color:var(--or);font-size:13px;letter-spacing:.08em}
+.k{display:flex;flex-direction:column;gap:8px;padding-top:14px;border-top:1.5px solid var(--line);min-width:0}
+.kh{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.kh b{font-family:var(--mono);font-size:19px;color:var(--or)}.kh span{color:var(--mut)}
+.code{position:relative;background:var(--code);border:1.5px solid var(--line);border-radius:14px;min-width:0}
+.code pre{margin:0;padding:46px 16px 16px;font-family:var(--mono);font-size:14.5px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.code button{position:absolute;top:8px;right:8px;background:var(--line);color:var(--ink);border:0;border-radius:9px;padding:7px 12px;font:600 13px var(--body);cursor:pointer;min-height:34px}
+.code button.ok{background:var(--or);color:#140A05}
+button:focus-visible,a:focus-visible{outline:2px solid var(--bl);outline-offset:2px}
+ol,ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
+.cta{background:var(--or);color:#140A05;border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.cta p{font-weight:600}.num.dark{color:#140A05;opacity:.75}
+a.btn{display:flex;align-items:center;justify-content:center;text-align:center;border-radius:14px;padding:16px 20px;font-weight:800;font-size:16px;text-decoration:none}
+a.btn.dark{background:#140A05;color:var(--ink)}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:linear-gradient(transparent,var(--bg) 35%)}
+.bar a{max-width:760px;margin:0 auto;background:var(--or);color:#140A05}
+</style></head><body>
+<main class="wrap">
+<span class="badge"><i></i>Нейрокоды · бесплатно</span>
+<h1><em>38 кодов</em> для ChatGPT и Claude</h1>
+<p class="lead">Короткая команда перед вопросом, и нейросеть отвечает по-другому: коротко, честно, по шагам или вашим голосом. Ниже все коды из моих рилсов с полными фразами. Копируй и пользуйся.</p>
+<section class="cta"><div class="num dark">15 · 16 · 17 ДЕКАБРЯ · 18:00 МСК · БЕСПЛАТНО</div>
+<h2>Хочешь десятки таких команд и разбор на живых задачах?</h2><p>Три вечера, после которых нейросеть перестанет выдавать фигню: тексты, карточки, ролики, таблицы и сайты с первого раза.</p>
+<a class="btn dark" href="https://olgapuzanova.com/neurocodes/?utm_source=instagram&utm_medium=kody_page">Прийти на интенсив «Нейрокоды»</a></section>
+<section class="card"><div class="num">КАК ПОЛЬЗОВАТЬСЯ</div><h2>Два способа</h2>
+<ol><li><b>Сразу.</b> Скопируй полную фразу кода и вставь в начало или конец своего запроса. Работает в ChatGPT, Claude и любой другой нейросети.</li>
+<li><b>Один раз научить.</b> Отправь в ChatGPT сообщение ниже, он запомнит коды, и дальше хватит писать просто <b>/short</b>. В Claude вставь этот текст в Настройки → Профиль → инструкции или в инструкции проекта.</li></ol>
+<div class="code"><button type="button" data-copy>Скопировать все коды</button><pre>Запомни мои коды. Когда я пишу код в начале или в конце сообщения, выполняй его:
+/short = ответ в 3 предложения
+/eli5 = объяснит, как десятилетнему
+/steps = инструкция по пунктам
+/table = сравнение в таблице
+/critic = найдёт слабые места
+/ask = сначала расспросит
+/casual = уберёт канцелярит
+/variants = 5 разных идей
+/factcheck = отделит факты от догадок
+/plan = разложит задачу по дням
+/deepthink = сначала подумает, потом напишет
+/expert = ответ как у специалиста
+/example = живые детали из жизни
+/review = перечитает и исправит
+/humanize = уберёт казённые фразы
+/truth = без комплиментов
+/cons = 5 причин, почему не сработает
+/alternatives = 3 других пути к цели
+/worstcase = что будет, если всё пойдёт плохо
+/devil = встанет на противоположную сторону
+/interview = 10 вопросов перед работой
+/template = сохранит удачный ответ как образец
+/role = конкретный помощник
+/teacher = объяснит, как добрый учитель
+/hint = намёк вместо решения
+/check = найдёт ошибку
+/flashcards = вопросы для повторения
+/quiz = весёлая викторина
+/noAI = убери признаки текста от нейросети</pre></div>
+<p class="mut">Если ChatGPT не запомнил, проверь, что память включена: Настройки → Персонализация → Память. Коды для фото лучше вставлять полной фразой вместе с фото.</p></section>
+<section class="card"><div class="num">НАБОР 1</div><h2>Чтобы ответ был понятным</h2><p class="mut">Из рилса про 10 кодов со скрытыми режимами</p><div class="k"><div class="kh"><b>/short</b><span>ответ в 3 предложения</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Ответь коротко: максимум 3 предложения, без вступлений и повторов. Только главное.</pre></div></div><div class="k"><div class="kh"><b>/eli5</b><span>объяснит, как десятилетнему</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Объясни так, будто мне 10 лет: простыми словами, без терминов, с одним примером из обычной жизни.</pre></div></div><div class="k"><div class="kh"><b>/steps</b><span>инструкция по пунктам</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Распиши как пошаговую инструкцию: пронумерованные шаги, в каждом одно действие. В конце скажи, как проверить, что всё получилось.</pre></div></div><div class="k"><div class="kh"><b>/table</b><span>сравнение в таблице</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Оформи ответ таблицей: варианты в строках, критерии в колонках. Под таблицей одна строка с выводом, что выбрать и почему.</pre></div></div><div class="k"><div class="kh"><b>/critic</b><span>найдёт слабые места</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Найди слабые места в моём тексте или идее: что непонятно, что не убеждает, где ошибки. Перечисли по пунктам и к каждому предложи, как исправить.</pre></div></div><div class="k"><div class="kh"><b>/ask</b><span>сначала расспросит</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Прежде чем отвечать, задай мне 5 уточняющих вопросов, чтобы понять задачу. Не отвечай, пока я не отвечу на вопросы.</pre></div></div><div class="k"><div class="kh"><b>/casual</b><span>уберёт канцелярит</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Перепиши обычным человеческим языком, как будто объясняешь другу. Убери канцелярит, сложные обороты и пафос.</pre></div></div><div class="k"><div class="kh"><b>/variants</b><span>5 разных идей</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Дай 5 разных вариантов, а не один. Они должны заметно отличаться по подходу и тону. Пронумеруй.</pre></div></div><div class="k"><div class="kh"><b>/factcheck</b><span>отделит факты от догадок</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Раздели ответ на две части: что ты знаешь точно и что предполагаешь. Где не уверен, так и скажи и подскажи, где это проверить.</pre></div></div><div class="k"><div class="kh"><b>/plan</b><span>разложит задачу по дням</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Разложи задачу на план по дням: что делать каждый день, сколько времени займёт и какой результат будет в конце дня.</pre></div></div></section><section class="card"><div class="num">НАБОР 2</div><h2>Чтобы ответ стал в 10 раз лучше</h2><p class="mut">Из рилса про 5 секретных кодов</p><div class="k"><div class="kh"><b>/deepthink</b><span>сначала подумает, потом напишет</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Сначала подумай над задачей по шагам: что от тебя хотят, какие есть варианты, какой лучший. Потом дай итоговый ответ.</pre></div></div><div class="k"><div class="kh"><b>/expert</b><span>ответ как у специалиста</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Ответь как специалист с 20-летним опытом в этой теме: конкретно, с профессиональными советами и типичными ошибками новичков.</pre></div></div><div class="k"><div class="kh"><b>/example</b><span>живые детали из жизни</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Добавь в ответ конкретные примеры и живые детали из жизни, чтобы текст не звучал общими словами.</pre></div></div><div class="k"><div class="kh"><b>/review</b><span>перечитает и исправит</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Перечитай свой ответ как строгий редактор: найди ошибки, повторы и слабые места, исправь их и покажи финальную версию.</pre></div></div><div class="k"><div class="kh"><b>/humanize</b><span>уберёт казённые фразы</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Сделай текст живым и тёплым, как будто его написал человек, который хорошо знает адресата. Убери шаблонные пожелания и казённые фразы.</pre></div></div></section><section class="card"><div class="num">НАБОР 3</div><h2>Чтобы нейросеть перестала поддакивать</h2><p class="mut">Из рилса «почему мне никто не рассказывал»</p><div class="k"><div class="kh"><b>/truth</b><span>без комплиментов</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Отвечай честно и без комплиментов. Не старайся мне понравиться, мне важна правда, даже неприятная.</pre></div></div><div class="k"><div class="kh"><b>/cons</b><span>5 причин, почему не сработает</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Назови 5 причин, почему моя идея может не сработать. Для каждой оцени, насколько это вероятно и что с этим можно сделать.</pre></div></div><div class="k"><div class="kh"><b>/alternatives</b><span>3 других пути к цели</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Предложи 3 других способа прийти к той же цели. Сравни их с моим вариантом по деньгам, времени и рискам.</pre></div></div><div class="k"><div class="kh"><b>/worstcase</b><span>что будет, если всё пойдёт плохо</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Спокойно опиши худший сценарий: что будет, если всё пойдёт плохо, сколько я потеряю и как подстраховаться заранее.</pre></div></div><div class="k"><div class="kh"><b>/devil</b><span>встанет на противоположную сторону</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Стань адвокатом дьявола: не соглашайся со мной и защищай противоположную точку зрения как можно убедительнее.</pre></div></div></section><section class="card"><div class="num">НАБОР 4</div><h2>Чтобы чат стал личным помощником</h2><p class="mut">Из рилса про 3 кода, чтобы не использовать его как тупой чат</p><div class="k"><div class="kh"><b>/interview</b><span>10 вопросов перед работой</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Прежде чем писать, задай мне 10 вопросов про задачу: для кого это, какой результат нужен, какие есть детали и пожелания. Пиши только после моих ответов.</pre></div></div><div class="k"><div class="kh"><b>/template</b><span>сохранит удачный ответ как образец</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Запомни этот ответ как образец. Дальше в этом чате делай все похожие задачи в том же тоне, той же длины и той же структуры.</pre></div></div><div class="k"><div class="kh"><b>/role</b><span>конкретный помощник</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Стань [роль, например: опытная продавщица магазина одежды]. Отвечай с её опытом и её словами, давай советы, которые дала бы она.</pre></div></div></section><section class="card"><div class="num">НАБОР 5</div><h2>Для фото</h2><p class="mut">Загрузи фото в ChatGPT и вставь фразу</p><div class="k"><div class="kh"><b>/background</b><span>уберёт лишнее с фона</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Замени фон на этом фото на аккуратную светлую стену. Человека, лицо, позу и одежду не меняй.</pre></div></div><div class="k"><div class="kh"><b>/studio</b><span>свет как в фотостудии</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Сделай освещение ровным и мягким, как на профессиональной фотосессии. Лицо, черты и пропорции не меняй.</pre></div></div><div class="k"><div class="kh"><b>/outfitchange</b><span>переоденет</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Переодень человека на фото в [опиши одежду]. Лицо, причёску, позу и фон оставь как есть.</pre></div></div><div class="k"><div class="kh"><b>/retouch</b><span>аккуратная ретушь</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Сделай лёгкую ретушь: убери мелкие покраснения и блики, но оставь кожу живой, с текстурой. Без эффекта пластика.</pre></div></div><div class="k"><div class="kh"><b>/keepface</b><span>лицо останется вашим</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Важно: ничего не меняй в чертах лица. Форма лица, глаза, нос, губы и возраст остаются точно как на исходном фото.</pre></div></div><div class="k"><div class="kh"><b>/softlight</b><span>мягкий ровный свет</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Сделай освещение мягким и ровным, без жёстких теней. Черты лица не меняй.</pre></div></div><div class="k"><div class="kh"><b>/hd</b><span>качество старого снимка</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Улучши качество снимка: резкость, детали, без шума. Ничего не дорисовывай и не меняй лицо.</pre></div></div><div class="k"><div class="kh"><b>/remove</b><span>сотрёт лишние предметы</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Убери с фото [что убрать]. Остальное, включая человека и его лицо, оставь без изменений.</pre></div></div><div class="k"><div class="kh"><b>/pose</b><span>сменит позу, оставит вас собой</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Измени только позу: [опиши позу]. Лицо, одежду и фон сохрани точно как на исходном фото.</pre></div></div></section><section class="card"><div class="num">НАБОР 6</div><h2>Для учёбы и домашки</h2><p class="mut">Из рилса про 5 коротких команд</p><div class="k"><div class="kh"><b>/teacher</b><span>объяснит, как добрый учитель</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Объясни решение по шагам, как добрый школьный учитель объясняет третьекласснику: просто, с примером и проверкой.</pre></div></div><div class="k"><div class="kh"><b>/hint</b><span>намёк вместо решения</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Не решай за меня. Дай маленькую подсказку, с чего начать, чтобы я дошёл до ответа сам.</pre></div></div><div class="k"><div class="kh"><b>/check</b><span>найдёт ошибку</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Проверь моё решение. Если есть ошибка, покажи, на каком шаге сбились, и объясни, почему так нельзя.</pre></div></div><div class="k"><div class="kh"><b>/flashcards</b><span>вопросы для повторения</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Сделай из этого текста 10 карточек для повторения: вопрос и короткий ответ.</pre></div></div><div class="k"><div class="kh"><b>/quiz</b><span>весёлая викторина</span></div><div class="code"><button type="button" data-copy>Скопировать</button><pre>Сделай короткую весёлую викторину из 5 вопросов по этой теме. Задавай по одному вопросу и жди моего ответа.</pre></div></div></section>
+<section class="card"><div class="num">НАБОР 7</div><h2>Чтобы Claude писал вашим голосом</h2><p class="mut">Из рилса «Claude пишет как человек»</p>
+<ol><li>Открой Claude, нажми на значок настроек под полем ввода и выбери «Стиль» → «Создать свой стиль».</li>
+<li>Загрузи 3-4 своих старых текста, которые писал(а) сам(а): посты, письма, сообщения клиентам.</li>
+<li>Claude опишет твою манеру. Поправь описание, если что-то не так, и сохрани.</li>
+<li>В новом чате выбирай свой стиль, и тексты будут звучать как ты.</li></ol></section>
+<section class="card"><div class="num">НАБОР 8</div><h2>Шпаргалка для своего SMM-скилла</h2><p class="mut">Из рилса про скилл, который заменяет агентство. Заполни скобки и вставь в инструкции проекта Claude или в начало чата.</p><div class="code"><button type="button" data-copy>Скопировать</button><pre>Ты мой SMM-помощник. Вот всё про мой бизнес:
+1. Кто я и что продаю: [ниша, услуги, цены]
+2. Мои клиенты: [кто они, возраст, чего хотят, чего боятся]
+3. Как я с ними разговариваю: [на ты или на вы, с юмором или серьёзно, любимые слова]
+4. Посты, которые хорошо заходили: [вставь 2-3 текста]
+5. Чего не писать: [запретные темы и слова]
+Когда я пишу «план на неделю», дай 7 идей постов, тексты к ним в моём тоне и подписи к сторис.</pre></div></section>
+<section class="card"><div class="num">НАБОР 9</div><h2>Код /noAI: чтобы текст не узнали с первой строки</h2><p class="mut">Из рилса про приметы текстов нейросети. Вставь после готового текста.</p><div class="code"><button type="button" data-copy>Скопировать</button><pre>/noAI Перечитай текст и убери всё, по чему видно, что его писала нейросеть:
+- шаблонные вступления вроде «В современном быстро меняющемся мире»
+- длинные тире (замени на точку или запятую)
+- перечисления ровно по три пункта везде подряд
+- фразы «давайте разберёмся», «важно отметить», «стоит подчеркнуть», «в заключение»
+- восторженные слова «уникальный», «невероятный», «революционный»
+- противопоставления «это не просто X, это Y»
+- одинаковую длину всех предложений
+Пиши проще и короче, как живой человек.</pre></div></section>
+<section class="cta"><div class="num dark">15 · 16 · 17 ДЕКАБРЯ · 18:00 МСК · БЕСПЛАТНО</div>
+<h2>Это только начало. На интенсиве покажу ещё десятки команд</h2><p>Три вечера, после которых нейросеть перестанет выдавать фигню: тексты, карточки, ролики, таблицы и сайты с первого раза.</p>
+<a class="btn dark" href="https://olgapuzanova.com/neurocodes/?utm_source=instagram&utm_medium=kody_page">Прийти на интенсив «Нейрокоды»</a></section>
+<p class="mut">Ольга Пузанова · <a href="https://t.me/olgapuzanovva" style="color:var(--bl)">Telegram</a></p>
+</main>
+<div class="bar"><a class="btn" href="https://olgapuzanova.com/neurocodes/?utm_source=instagram&utm_medium=kody_page">Прийти на бесплатный интенсив</a></div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+ const t=b.nextElementSibling.textContent,old=b.textContent;
+ try{await navigator.clipboard.writeText(t)}catch(e){const r=document.createRange();r.selectNodeContents(b.nextElementSibling);const s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy')}catch(_){}}
+ b.textContent='Скопировано ✓';b.classList.add('ok');setTimeout(()=>{b.textContent=old;b.classList.remove('ok')},1600)}));
+</script>
+</body></html>
